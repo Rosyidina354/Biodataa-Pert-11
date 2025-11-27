@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <style>
+        body {
+            background-color: white;
+            font-size: 20px;
+        }
+
+        #header {
+            display: flex;
+
+        }
+
+        #header img {
+            width: 130px;
+            margin-left: 90px;
+        }
+
+        #header .namaunindra {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        #header .isi {
+            text-align: center;
+            margin-left: 375px;
+            margin-top: 30px;
+        }
+
+        .garis {
+            border: 4px solid navy;
+        }
+
+        .namaBiodata {
+            text-align: center;
+        }
+
+        .tabel {
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        .tabel .td {
+            text-align: center;
+            padding: 5px 10px;
+        }
+
+        .tombol {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">
+        <img src="img_unindra.png" alt="Foto Unidra">
+
+        <p class="isi"><b class="namaunindra">UNIVERSITAS INDRAPRASTA PGRI <br> (UNINDRA) <br><br> <span>
+                    <i> <strong> Jl. Nangka No.58 Tanjung Barat - Jaksel</strong></i></b></span></p>
+    </div>
+    <hr class="garis">
+    <div>
+        <p class="namaBiodata"> <b> BIODATA MAHASISWA </b></p>
+        <table class="tabel" cellpadding="3">
+            <tr>
+                <td>NAMA</td>
+                <td class="td">:</td>
+                <td><input type="text" name="nama"></td>
+            </tr>
+
+            <tr>
+                <td>ALAMAT</td>
+                <td class="td">:</td>
+                <td><textarea name="alamat" rows="5" cols="60"></textarea></td>
+            </tr>
+            <tr>
+                <td>TANGGAL LAHIR</td>
+                <td class="td">:</td>
+                <td><input type="date" name="tgl"></td>
+            </tr>
+            <tr>
+                <td>TELP</td>
+                <td class="td">:</td>
+                <td><input type="number" name="telepon"></td>
+            </tr>
+            <tr>
+                <td>EMAIL</td>
+                <td class="td">:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+        </table>
+        <div class="tombol">
+            <button class="sumbit" type="submit">Simpan</button>
+            <button class="reset" type="reset">Batal</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
